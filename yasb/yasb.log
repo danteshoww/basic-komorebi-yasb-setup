@@ -1,0 +1,687 @@
+2026-12-08 23:32:23,122 [INFO] [Dummy-12] [windows_desktop_service/service.py:362]: Explorer restarted, reconnecting to the virtual desktop service
+Windows fatal exception: code 0x800706ba
+
+Thread 0x000080a4 [KomorebiEventListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 730 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 173 in _wait
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 210 in _read_message
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 127 in _listen
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 104 in run
+
+Thread 0x00001e58 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 238 in run
+
+Thread 0x00003ddc [Thread-141 (read_errors)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 190 in read_errors
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00006fcc [Thread-140 (read_output)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 172 in read_output
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00007410 [Thread-139 (_run)] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\subprocess.py", line 1771 in _wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\subprocess.py", line 1445 in wait
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 200 in _start
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 134 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000064cc [asyncio_0] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\concurrent\futures\thread.py", line 116 in _worker
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000011e4 [BluetoothManager] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "D:\a\yasb\yasb\src\core\services\bluetooth\bluetooth_managers.py", line 117 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00008538 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\cpu\cpu_api.py", line 347 in run
+
+Thread 0x00006bec [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\memory\memory_api.py", line 249 in run
+
+Thread 0x00005ee8 [GpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\gpu\gpu_api.py", line 477 in run
+
+Thread 0x00008578 [NetworkTraffic auto] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\network_traffic\monitor.py", line 172 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00007cc0 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\brightness\service.py", line 303 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00008724 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line ??? in WaitForMultipleObjects
+  <invalid frame>
+
+Thread 0x000084f4 [SystrayHook] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\services\systray\systray.py", line 254 in run
+
+Thread 0x0000344c [ConnectionWatcher] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\network\connections.py", line 260 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000085d8 [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\quick_launch\workers.py", line 45 in _process_queue
+  File "D:\a\yasb\yasb\src\core\services\quick_launch\workers.py", line 38 in run
+
+Thread 0x00006018 [MediaService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 711 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\services\media\media.py", line 265 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Current thread 0x000080f8 [yasb-windows-desktops] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\comtypes\_post_coinit\unknwn.py", line 420 in Release
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\comtypes\_post_coinit\unknwn.py", line 288 in __del__
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\com.py", line 133 in reset
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 363 in _check_shell
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 203 in _run_job
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 87 in run
+
+Thread 0x00006f54 [SystemEventListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\event_listener.py", line 90 in run
+
+Thread 0x00007660 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 711 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x00002b20 [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\queue.py", line 1992026-12-08 23:32:23,160 [INFO] [MainThread] [root/appbar.py:109]: AppBarManager re-registering 4 bar(s) after Explorer restart
+ in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 182 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00002d74 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 435 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 98 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x0000066c [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 435 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 189 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00005a3c (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\shell32.py", line 120 in SHAppBarMessage
+  File "D:\a\yasb\yasb\src\core\utils\win32\app_bar.py", line 140 in _send
+  File "D:\a\yasb\yasb\src\core\utils\win32\app_bar.py", line 172 in remove_appbar
+  File "D:\a\yasb\yasb\src\core\bar\window.py", line 506 in remove_app_bar
+  File "D:\a\yasb\yasb\src\core\bar\appbar.py", line 112 in _reregister
+  File "D:\a\yasb\yasb\src\core\app\application.py", line 58 in run
+  File "D:\a\yasb\yasb\src\main.py", line 27 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+Windows fatal exception: code 0x800706ba
+
+Thread 0x000080a4 [KomorebiEventListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 730 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 173 in _wait
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 210 in _read_message
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 127 in _listen
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 104 in run
+
+Thread 0x00001e58 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 238 in run
+
+Thread 0x00003ddc [Thread-141 (read_errors)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 190 in read_errors
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00006fcc [Thread-140 (read_output)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 172 in read_output
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00007410 [Thread-139 (_run)] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\subprocess.py", line 1771 in _wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\subprocess.py", line 1445 in wait
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 200 in _start
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 134 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000064cc [asyncio_0] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\concurrent\futures\thread.py", line 116 in _worker
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000011e4 [BluetoothManager] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "D:\a\yasb\yasb\src\core\services\bluetooth\bluetooth_managers.py", line 117 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00008538 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\cpu\cpu_api.py", line 347 in run
+
+Thread 0x00006bec [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\memory\memory_api.py", line 249 in run
+
+Thread 0x00005ee8 [GpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\gpu\gpu_api.py", line 477 in run
+
+Thread 0x00008578 [NetworkTraffic auto] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\network_traffic\monitor.py", line 172 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00007cc0 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\brightness\service.py", line 303 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00008724 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 730 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\services\audio_visualizer\loopback.py", line 602 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\services\audio_visualizer\loopback.py", line 556 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run2026-12-08 23:32:23,207 [INFO] [MainThread] [root/app_bar.py:129]: Bar frame-left Created on Screen: LED MONITOR [Bar Thickness: 48px, DPI Scale: 1.0]
+
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000084f4 [SystrayHook] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\services\systray\systray.py", line 254 in run
+
+Thread 0x0000344c [ConnectionWatcher] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\network\connections.py", line 260 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000085d8 [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\quick_launch\workers.py", line 45 in _process_queue
+  File "D:\a\yasb\yasb\src\core\services\quick_launch\workers.py", line 38 in run
+
+Thread 0x00006018 [MediaService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 711 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\services\media\media.py", line 265 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Current thread 0x000080f8 [yasb-windows-desktops] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\comtypes\_post_coinit\unknwn.py", line 420 in Release
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\comtypes\_post_coinit\unknwn.py", line 288 in __del__
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\com.py", line 133 in reset
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 363 in _check_shell
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 203 in _run_job
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 87 in run
+
+Thread 0x00006f54 [SystemEventListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\event_listener.py", line 90 in run
+
+Thread 0x00007660 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 711 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x00002b20 [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 182 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00002d74 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 435 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 98 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x0000066c [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 435 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 189 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00005a3c (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\shell32.py", line 120 in SHAppBarMessage
+  File "D:\a\yasb\yasb\src\core\utils\win32\app_bar.py", line 140 in _send
+  File "D:\a\yasb\yasb\src\core\utils\win32\app_bar.py", line 172 in remove_appbar
+  File "D:\a\yasb\yasb\src\core\bar\window.py", line 506 in remove_app_bar
+  File "D:\a\yasb\yasb\src\core\bar\appbar.py", line 112 in _reregister
+  File "D:\a\yasb\yasb\src\core\app\application.py", line 58 in run
+  File "D:\a\yasb\yasb\src\main.py", line 27 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+Windows fatal exception: code 0x800706ba
+
+Thread 0x000080a4 [KomorebiEventListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 730 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 173 in _wait
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 210 in _read_message
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 127 in _listen
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 104 in run
+
+Thread 0x00001e58 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 238 in run
+
+Thread 0x00003ddc [Thread-141 (read_errors)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 190 in read_errors
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00006fcc [Thread-140 (read_output)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 172 in read_output
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00007410 [Thread-139 (_run)] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\subprocess.py", line 1771 in _wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\subprocess.py", line 1445 in wait
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 200 in _start
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 134 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000064cc [asyncio_0] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\concurrent\futures\thread.py", line 116 in _worker
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000011e4 [BluetoothManager] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "D:\a\yasb\yasb\src\core\services\bluetooth\bluetooth_managers.py", line 117 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00008538 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\cpu\cpu_api.py", line 347 in run
+
+Thread 0x00006bec [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\memory\memory_api.py", line 249 in run
+
+Thread 0x00005ee8 [GpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\gpu\gpu_api.py", line 477 in run
+
+Thread 0x00008578 [NetworkTraffic auto] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\network_traffic\monitor.py", line 172 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00007cc0 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\brightness\service.py", line 303 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00008724 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 730 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\services\audio_visualizer\loopback.py", line 602 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\services\audio_visualizer\loopback.py", line 556 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000084f4 [SystrayHook] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\services\systray\systray.py", line 254 in run
+
+Thread 0x0000344c [ConnectionWatcher] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\network\connections.py", line 260 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000085d8 [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\quick_launch\workers.py", line 45 in _process_queue
+  File "D:\a\yasb\yasb\src\core\services\quick_launch\workers.py", line 38 in run
+
+Thread 0x00006018 [MediaService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 711 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\services\media\media.py", line 265 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Current thread 0x000080f8 [yasb-windows-desktops] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\comtypes\_post_coinit\unknwn.py", line 420 in Release
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\comtypes\_post_coinit\unknwn.py", line 288 in __del__
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 364 in _check_shell
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 203 in _run_job
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 87 in run
+
+Thread 0x00006f54 [SystemEventListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\event_listener.py", line 90 in run
+
+Thread 0x00007660 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 711 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x00002b20 [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 182 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00002d74 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 435 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 98 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x0000066c [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 435 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 189 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00005a3c (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\shell32.py", line 120 in SHAppBarMessage
+  File "D:\a\yasb\yasb\src\core\utils\win32\app_bar.py", line 140 in _send
+  File "D:\a\yasb\yasb\src\core\utils\win32\app_bar.py", line 145 in register_new
+  File "D:\a\yasb\yasb\src\core\utils\win32\app_bar.py", line 91 in create_appbar
+  File "D:\a\yasb\yasb\src\core\bar\window.py", line 494 in update_app_bar
+  File "D:\a\yasb\yasb\src\core\bar\appbar.py", line 113 in _reregister
+  File "D:\a\yasb\yasb\src\core\app\application.py", line 58 in run
+  File "D:\a\yasb\yasb\src\main.py", line 27 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+Windows fatal exception: code 0x800706ba
+
+Thread 0x000080a4 [KomorebiEventListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 730 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 173 in _wait
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 210 in _read_message
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 127 in _listen
+  File "D:\a\yasb\yasb\src\core\services\komorebi\event_listener.py", line 104 in run
+
+Thread 0x00001e58 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 238 in run
+
+Thread 0x00003ddc [Thread-141 (read_errors)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 190 in read_errors
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00006fcc [Thread-140 (read_output)] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 172 in read_output
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00007410 [Thread-139 (_run)] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\subprocess.py", line 1771 in _wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\subprocess.py", line 1445 in wait
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 200 in _start
+  File "D:\a\yasb\yasb\src\core\services\process\process.py", line 134 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000064cc [asyncio_0] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\concurrent\futures\thread.py", line 116 in _worker
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000011e4 [BluetoothManager] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "D:\a\yasb\yasb\src\core\services\bluetooth\bluetooth_managers.py", line 117 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00008538 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\cpu\cpu_api.py", line 347 in run
+
+Thread 0x00006bec [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\memory\memory_api.py", line 249 in run
+
+Thread 0x00005ee82026-12-08 23:32:23,321 [INFO] [MainThread] [root/app_bar.py:129]: Bar frame-top Created on Screen: LED MONITOR [Bar Thickness: 10px, DPI Scale: 1.0]
+ [GpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\gpu\gpu_api.py", line 477 in run
+
+Thread 0x00008578 [NetworkTraffic auto] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\network_traffic\monitor.py", line 172 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00007cc0 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\brightness\service.py", line 303 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00008724 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 730 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\services\audio_visualizer\loopback.py", line 602 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\services\audio_visualizer\loopback.py", line 556 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000084f4 [SystrayHook] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 370 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\services\systray\systray.py", line 254 in run
+
+Thread 0x0000344c [ConnectionWatcher] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 665 in wait
+  File "D:\a\yasb\yasb\src\core\services\network\connections.py", line 260 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x000085d8 [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\services\quick_launch\workers.py", line 45 in _process_queue
+  File "D:\a\yasb\yasb\src\core\services\quick_launch\workers.py", line 38 in run
+
+Thread 0x00006018 [MediaService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 711 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\services\media\media.py", line 265 in _run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Current thread 0x000080f8 [yasb-windows-desktops] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\comtypes\_post_coinit\unknwn.py", line 420 in Release
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\comtypes\_post_coinit\unknwn.py", line 288 in __del__
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 3642026-12-08 23:32:23,348 [INFO] [MainThread] [root/app_bar.py:129]: Bar frame-right Created on Screen: LED MONITOR [Bar Thickness: 10px, DPI Scale: 1.0]
+ in _check_shell
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 203 in _run_job
+  File "D:\a\yasb\yasb\src\core\services\windows_desktops\service.py", line 87 in run
+
+Thread 0x00006f54 [SystemEventListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\event_listener.py", line 90 in run
+
+Thread 0x00007660 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 771 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\windows_events.py", line 445 in select
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 2032 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 682 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\asyncio\base_events.py", line 711 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x00002b20 [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 363 in wait
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 182 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+2026-12-08 23:32:23,362 [INFO] [MainThread] [root/app_bar.py:129]: Bar frame-bottom Created on Screen: LED MONITOR [Bar Thickness: 10px, DPI Scale: 1.0]
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00002d74 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 435 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 98 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x0000066c [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 435 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 189 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1161 in run
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1219 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.15.2\x64\Lib\threading.py", line 1181 in _bootstrap
+
+Thread 0x00005a3c (most recent call first):
+  File "D:\a\yasb\yasb\src\core\app\application.py", line 58 in run
+  File "D:\a\yasb\yasb\src\main.py", line 27 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-12-08 23:32:23,406 [INFO] [Dummy-12] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26300)
+2026-12-08 23:32:24,980 [INFO] [SystrayHook] [systray_hook/systray_hook.py:241]: Injecting into Explorer (PID: 2904)
+2026-12-08 23:32:24,983 [INFO] [SystrayHook] [systray_hook/systray_hook.py:348]: [DLL] Pipeline connected.
+2026-12-08 23:32:24,983 [INFO] [SystrayHook] [systray_hook/systray_hook.py:348]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-12-08 23:32:24,983 [INFO] [SystrayHook] [systray_hook/systray_hook.py:348]: [DLL] Watchdog active. Sleeping until host drops.
+2026-12-08 23:32:32,708 [WARNING] [MainThread] [qt/log.py:87]: QEventDispatcherWin32Private::registerTimer: Failed to create a precise timer with interval 500 ms, downgrading to a coarse one...
+2026-12-08 23:32:32,710 [WARNING] [MainThread] [qt/log.py:87]: QEventDispatcherWin32Private::registerTimer: Failed to create a precise timer with interval 500 ms, downgrading to a coarse one...
+2026-12-08 23:38:51,242 [INFO] [MainThread] [root/controller.py:20]: Reloading Application from tray...
+2026-12-08 23:38:52,038 [INFO] [MainThread] [root/log.py:110]: YASB v3.0.0
+2026-12-08 23:38:52,039 [INFO] [MainThread] [root/single_instance.py:36]: Waiting for previous YASB instance to exit...
+2026-12-08 23:38:52,540 [INFO] [MainThread] [root/single_instance.py:41]: Previous instance exited, continuing startup.
+2026-12-08 23:38:52,540 [INFO] [CLIPipeServer] [cli_server/server.py:170]: CLI server started v1.3.0
+2026-12-08 23:38:52,964 [INFO] [Dummy-13] [root/event_listener.py:249]: Komorebi connected to named pipe: yasb-0dcdbba1-f382-11f1-91b0-90de80c8bcab
+2026-12-08 23:38:52,971 [INFO] [Dummy-15] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26300)
+2026-12-08 23:38:53,000 [INFO] [MainThread] [root/app_bar.py:129]: Bar frame-left Created on Screen: LED MONITOR [Bar Thickness: 48px, DPI Scale: 1.0]
+2026-12-08 23:38:53,244 [INFO] [MainThread] [root/app_bar.py:129]: Bar frame-top Created on Screen: LED MONITOR [Bar Thickness: 10px, DPI Scale: 1.0]
+2026-12-08 23:38:53,398 [INFO] [MainThread] [root/app_bar.py:129]: Bar frame-right Created on Screen: LED MONITOR [Bar Thickness: 10px, DPI Scale: 1.0]
+2026-12-08 23:38:53,427 [INFO] [MainThread] [root/app_bar.py:129]: Bar frame-bottom Created on Screen: LED MONITOR [Bar Thickness: 10px, DPI Scale: 1.0]
+2026-12-08 23:38:53,450 [INFO] [MainThread] [root/watcher.py:213]: Watching for changes: C:\Users\Danteshow\.config\yasb
+2026-12-08 23:38:53,505 [INFO] [SystrayHook] [systray_hook/systray_hook.py:241]: Injecting into Explorer (PID: 2904)
+2026-12-08 23:38:53,526 [INFO] [SystrayHook] [systray_hook/systray_hook.py:348]: [DLL] Pipeline connected.
+2026-12-08 23:38:53,530 [INFO] [SystrayHook] [systray_hook/systray_hook.py:348]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-12-08 23:38:53,531 [INFO] [SystrayHook] [systray_hook/systray_hook.py:348]: [DLL] Watchdog active. Sleeping until host drops.
+2026-12-08 23:38:53,816 [INFO] [yasb-audio-visualizer] [root/loopback.py:687]: Audio visualizer: loopback capture open on 'Alto-falantes (Realtek High Definition Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-08 23:38:53,889 [INFO] [BrightnessDetect] [root/service.py:371]: Monitor 65537: DDC=True scheme=False
+2026-12-08 23:39:11,201 [INFO] [MainThread] [root/service.py:55]: Apps were installed, removed or updated, rebuild.
+2026-12-08 23:45:25,492 [INFO] [MainThread] [root/service.py:55]: Apps were installed, removed or updated, rebuild.

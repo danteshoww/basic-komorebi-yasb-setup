@@ -1,0 +1,7 @@
+# Tacky Borders
+tacky-borders/*.sock
+tacky-borders/*.log
+
+# Temporary files
+*.tmp
+*.temp

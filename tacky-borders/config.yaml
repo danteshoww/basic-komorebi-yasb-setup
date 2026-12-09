@@ -1,0 +1,103 @@
+# tacky-borders no tema Celestial do YASB.
+# Cores do celestial.qml: pétala #5ED0D9, ciano #67BDEC, gelo #91D3F3, lilás #A592A9, índigo #212A51,
+# royal #283D78, menta #7FE0C4, ouro #E8CF94.
+# Vai em %userprofile%\.config\tacky-borders\config.yaml; com watch_config_changes, ele recarrega ao salvar.
+
+watch_config_changes: True
+enable_logging: True
+enable_ipc_server: True
+
+# V2 é preciso para os efeitos (brilho)
+rendering_backend: V2
+
+global:
+  # Fina, como a moldura do YASB
+  border_width: 2
+  border_offset: -1
+  border_radius: Auto
+  border_z_order: AboveWindow
+  follow_native_border: True
+  initialize_delay: 200
+  unminimize_delay: 150
+
+  # Janela ativa: pétala -> ciano -> lilás, as cores do vestido e do céu do wallpaper.
+  # (mantenha o formato "colors: [...]" + "direction": o matugen/apply.ps1 procura por ele)
+  active_color:
+    colors: ["#5ED0D9", "#67BDEC", "#A592A9"]
+    direction: 45deg
+
+  # Janela inativa: índigo -> royal, discreto sobre o preto
+  inactive_color:
+    colors: ["#212A51", "#283D78"]
+    direction:
+      start: [0.0, 1.0]
+      end: [1.0, 0.0]
+
+  # Tipos de janela do komorebi: pilha lilás, monocle menta, flutuante ouro
+  komorebi_colors:
+    stack_color: "#A592A9"
+    monocle_color: "#7FE0C4"
+    floating_color: "#E8CF94"
+    enabled: True
+
+  # Só fade (barato); sem spiral
+  animations:
+    active:
+      - type: Fade
+        duration: 200
+        easing: EaseInOutQuad
+    inactive:
+      - type: Fade
+        duration: 200
+        easing: EaseInOutQuad
+    fps: 60
+    enabled: True
+
+  # Brilho suave só na janela ativa, na cor da borda
+  effects:
+    active:
+      - type: Glow
+        blur: 8.0
+        spread: 0.0
+        opacity: 0.45
+    inactive: []
+    enabled: True
+
+window_rules:
+  - match: Class
+    name: "Windows.UI.Core.CoreWindow"
+    enabled: False
+
+  - match: Class
+    name: "XamlExplorerHostIslandWindow"
+    enabled: False
+
+  - match: Process
+    name: "tacky-borders"
+    enabled: False
+
+  - match: Process
+    name: "zebar"
+    enabled: False
+
+  - match: Title
+    name: "komorebi-bar"
+    enabled: False
+
+  - match: Title
+    name: "keyviz"
+    enabled: False
+
+  - match: Title
+    name: "Picture-in-Picture"
+    enabled: False
+
+  - match: Process
+    name: "seelen-ui"
+    enabled: False
+
+  # As barras do YASB não levam borda
+  - match: Process
+    name: "yasb"
+    strategy: Contains
+    enabled: False
