@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36083458/README.md)
-::: {align="center"}
+
 # Windows Setup
 
 **Guia de instalação e restauração do ambiente Windows**
